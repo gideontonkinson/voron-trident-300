@@ -30,7 +30,7 @@
             "status": "None",
             "dist_hub": 45.0,
             "td1_data": {},
-            "endstops": "load,hub,tool_start,buffer_advance,buffer_trailing,lane1_bt_prep,lane1_bt_load"
+            "endstops": "load,hub,tool_start,tool_end,buffer_advance,buffer_trailing,lane1_bt_prep,lane1_bt_load,lane1_bt_tool"
         },
         "lane2_bt": {
             "name": "lane2_bt",
@@ -62,7 +62,7 @@
             "status": "None",
             "dist_hub": -5.88,
             "td1_data": {},
-            "endstops": "load,hub,tool_start,buffer_advance,buffer_trailing,lane2_bt_prep,lane2_bt_load"
+            "endstops": "load,hub,tool_start,tool_end,buffer_advance,buffer_trailing,lane2_bt_prep,lane2_bt_load,lane2_bt_tool"
         }
     },
     "NightOwl_WT": {
@@ -96,7 +96,7 @@
             "status": "None",
             "dist_hub": 91.62,
             "td1_data": {},
-            "endstops": "load,hub,tool_start,buffer_advance,buffer_trailing,lane1_wt_prep,lane1_wt_load"
+            "endstops": "load,hub,tool_start,tool_end,buffer_advance,buffer_trailing,lane1_wt_prep,lane1_wt_load,lane1_wt_tool"
         },
         "lane2_wt": {
             "name": "lane2_wt",
@@ -128,7 +128,7 @@
             "status": "Loaded",
             "dist_hub": 90.55,
             "td1_data": {},
-            "endstops": "load,hub,tool_start,buffer_advance,buffer_trailing,lane2_wt_prep,lane2_wt_load"
+            "endstops": "load,hub,tool_start,tool_end,buffer_advance,buffer_trailing,lane2_wt_prep,lane2_wt_load,lane2_wt_tool"
         }
     },
     "system": {
