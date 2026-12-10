@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "status": "skipped",
+  "service": "moonraker.service",
+  "config": "/home/gideontonkinson/printer_data/config/moonraker.conf",
+  "instance": "a41e5b50bbc31382",
+  "registration_sha256": "1f3cc4e9d770220f93ac1628243c3c37d03df30bd5faf45332892e48388f9272",
+  "process": {
+    "pid": 1364,
+    "start_time": "2777",
+    "service": "moonraker.service",
+    "service_scope": "system"
+  },
+  "reason": "--no-restart"
+}

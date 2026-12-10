@@ -1,0 +1,10 @@
+{
+  "config": "/home/gideontonkinson/printer_data/config/printer.cfg",
+  "reason": "--no-restart",
+  "repo": "/home/gideontonkinson/klipper",
+  "restart_attempted": false,
+  "service": null,
+  "status": "skipped",
+  "updated_utc": "2026-12-10T02:43:33.591875+00:00",
+  "version": 1
+}
